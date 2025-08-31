@@ -1,0 +1,23 @@
+# 1. A well-defined, common request.
+38f, vegetarian, avoid peanuts; weight loss ~1600 kcal; prefers higher protein & fiber.
+
+# 2. High calorie target with a common vegan constraint.
+28m, vegan, bulking ~3000 kcal, high protein, no soy.
+
+# 3. "Awkward" Case => Extremely restrictive, will test the planner's ability to find a compromise.
+45f, vegetarian, ~1400 kcal, no dairy, no gluten, no nuts, no eggs.
+
+# 4. Tests a different diet and preference.
+35m, ~2500 kcal, non-vegetarian, no shellfish, low fat.
+
+# 5. A minimal request to check basic functionality.
+50f, ~1200 kcal, avoid wheat.
+
+# 6. Potentially Conflicting Preferences
+30f, vegetarian, ~1800 kcal, high fiber, low carb.
+
+# 7. Tests the system's default behaviors with very little input.
+40m, 2200 kcal.
+
+#8 failure case with very high calorie count while imposing restrictions
+Vegetarian, ~3000 kcal, no dairy, no wheat

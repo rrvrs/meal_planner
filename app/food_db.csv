@@ -1,0 +1,21 @@
+name,calories,allergens,protein,size,meal_type,tags,is_scalable,base_calories,base_protein,base_unit_name,base_quantity,max_daily_servings
+Roti,120,wheat,4,1 piece,"lunch,dinner","vegetarian,vegan",True,120,4,piece,1,3
+Dal Tadka,350,none,15,1 bowl,"lunch,dinner","vegetarian,vegan",True,350,15,bowl,1,3
+Palak Paneer,450,dairy,20,1 bowl,"lunch,dinner",vegetarian,True,450,20,bowl,1,2
+Vegetable Biryani,500,nuts,12,1 plate,"lunch,dinner",vegetarian,False,500,12,plate,1,2
+Idli with Sambar,300,none,10,2 pieces,breakfast,"vegetarian,vegan",True,150,5,piece,2,3
+Poha,220,nuts,5,1 bowl,breakfast,"vegetarian,vegan",True,220,5,bowl,1,3
+Rajma Chawal,600,none,25,1 plate,"lunch,dinner","vegetarian,vegan",False,600,25,plate,1,2
+Aloo Gobi,250,none,8,1 bowl,"lunch,dinner","vegetarian,vegan",True,250,8,bowl,1,3
+Hamburger,450,"wheat,dairy,soy",25,1 serving,"lunch,dinner",non-vegetarian,True,450,25,serving,1,2
+Macaroni & Cheese,310,"wheat,dairy",12,1 cup,"lunch,dinner",vegetarian,True,310,12,cup,1,3
+Pancakes with Syrup,250,"wheat,dairy,gluten",6,2 pancakes,breakfast,vegetarian,True,125,3,pancake,2,3
+Scrambled Eggs,200,"dairy,eggs",13,2 eggs,breakfast,vegetarian,True,100,6,egg,2,3
+Grilled Cheese Sandwich,370,"wheat,dairy",18,1 sandwich,lunch,vegetarian,True,370,18,sandwich,1,2
+Clam Chowder,200,"dairy,shellfish",9,1 bowl,"lunch,dinner",non-vegetarian,True,200,9,bowl,1,3
+Fried Chicken,320,"wheat,gluten",26,1 piece,"lunch,dinner",non-vegetarian,True,320,26,piece,1,3
+Apple Pie,350,"wheat,dairy",15,1 slice,snack,vegetarian,False,350,15,slice,1,3
+Caesar Salad,470,dairy,25,1 bowl,"lunch,dinner",non-vegetarian,True,470,25,bowl,1,2
+Greek Salad,150,none,5,1 bowl,lunch,vegetarian,True,150,5,bowl,1,3
+Cobb Salad,350,"dairy,eggs",20,1 bowl,"lunch,dinner",non-vegetarian,True,350,20,bowl,1,3
+Fruit Salad,150,none,2,1 cup,snack,"vegetarian,vegan",True,150,2,cup,1,3
