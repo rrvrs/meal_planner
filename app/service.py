@@ -136,7 +136,7 @@ class MealPlanner():
         """
         Reduces calories in a plan that is above the target range
         """
-        target = self.profile['calorie_target']
+        target = self.user_profile['calorie_target']
         upper_bound = int(1.1 * target)
 
         # trying to scale down an existing item
